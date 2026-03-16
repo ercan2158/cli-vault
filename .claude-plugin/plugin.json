@@ -1,0 +1,12 @@
+{
+  "name": "cli-vault",
+  "version": "1.0.0",
+  "description": "Install CLI tools, manage API keys, and onboard new services. A portable credential vault for AI coding agents.",
+  "author": {
+    "name": "Ercan",
+    "url": "https://ercan.tech"
+  },
+  "repository": "https://github.com/ercan2158/cli-vault",
+  "license": "MIT",
+  "keywords": ["cli", "credentials", "api-keys", "vault", "onboarding", "secrets", "tools"]
+}
